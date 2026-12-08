@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
-    <mxGraphModel dx="3020" dy="12" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="2873" dy="68" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -58,6 +58,16 @@
         <mxCell id="bQrAxxyJkQob0db4f4e7-13" connectable="0" parent="bQrAxxyJkQob0db4f4e7-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="Uplink From อาคารศูนย์พัฒนา" vertex="1">
           <mxGeometry relative="1" x="0.2788" y="-1" as="geometry">
             <mxPoint x="43" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJwYlKbcXxCgJaqHALCP-0" connectable="0" parent="bQrAxxyJkQob0db4f4e7-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span&gt;RG-CS61-10GT2MS-P&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2788" y="-1" as="geometry">
+            <mxPoint x="-278" y="-378" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJwYlKbcXxCgJaqHALCP-1" connectable="0" parent="bQrAxxyJkQob0db4f4e7-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span&gt;RG-CS61-10GT2MS-P&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2788" y="-1" as="geometry">
+            <mxPoint x="-282" y="-286" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bQrAxxyJkQob0db4f4e7-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;edgeStyle=orthogonalEdgeStyle;entryX=0.729;entryY=0.786;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;strokeColor=#FF8000;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" target="bQrAxxyJkQob0db4f4e7-3" value="">
