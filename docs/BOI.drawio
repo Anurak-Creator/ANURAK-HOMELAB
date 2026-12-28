@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="6309" dy="3275" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
+    <mxGraphModel dx="8154" dy="4510" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -492,7 +492,7 @@
           <mxGeometry height="33.15" width="99" x="-5407" y="-2528.15" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-110" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;rounded=0;fontSize=33;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;labelBackgroundColor=none;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;TIESC / ONE BANKOK&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="33.15" width="232" x="-4743.81" y="-2416.65" as="geometry" />
+          <mxGeometry height="33.15" width="232" x="-4499.81" y="-2414.85" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;roundedPerimeter=1;verticalAlign=top;" value="Distrubuition Switch" vertex="1">
           <mxGeometry height="144.5" width="128" x="-4395.81" y="-2354" as="geometry" />
