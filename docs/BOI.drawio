@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="8154" dy="4510" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
+    <mxGraphModel dx="6309" dy="3275" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -299,8 +299,8 @@
             <mxPoint x="-4377" y="-1557" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=center;verticalAlign=bottom;rounded=0;fontColor=#ffffff;fontSize=33;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;labelBackgroundColor=none;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;&lt;font&gt;&amp;nbsp;HQ DATA CENTER Floor 2&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="33.15" width="243" x="-4520" y="-1919" as="geometry" />
+        <mxCell id="ckvNwZAiyqLI4WobMt4t-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=center;verticalAlign=bottom;rounded=0;fontColor=#ffffff;fontSize=33;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;labelBackgroundColor=none;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;&lt;font&gt;&amp;nbsp;HQ DATA CENTER Floor 2&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="33.15" width="249" x="-4526" y="-1919" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-32" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;shadow=0;dashed=0;shape=mxgraph.ios7.icons.wifi;pointerEvents=1;labelPerimeter=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;" value="&lt;span style=&quot;color: rgb(51, 0, 0); font-family: Sarabun; background-color: rgb(241, 243, 244);&quot;&gt;AP 745 *8&lt;/span&gt;" vertex="1">
           <mxGeometry height="37" width="52.71" x="-5197" y="-1510" as="geometry" />
