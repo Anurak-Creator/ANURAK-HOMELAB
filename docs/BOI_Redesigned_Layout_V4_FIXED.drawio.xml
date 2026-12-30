@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (compatible; diagrams.net)">
   <diagram name="BOI Network Diagram - Layout V4 Fixed" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="2383" dy="3585" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="2600" dy="3746" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -11,7 +11,7 @@
           <mxGeometry height="117" width="99" x="1234.4399999999998" y="1009.8" as="geometry" />
         </mxCell>
         <mxCell id="UrBVsEn5GzI1T7t5l9qg-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Tahoma;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="524" width="563.66" x="880" y="390" as="geometry" />
+          <mxGeometry height="607.8" width="584.87" x="858.79" y="390" as="geometry" />
         </mxCell>
         <mxCell id="UrBVsEn5GzI1T7t5l9qg-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Tahoma;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="336" width="440.42" x="2433.21" y="998.23" as="geometry" />
@@ -28,7 +28,7 @@
         <mxCell id="ckvNwZAiyqLI4WobMt4t-226" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeWidth=1.4;strokeColor=#B8C7D9;fillColor=#F6FAFF;fontFamily=Tahoma;shadow=0;" value="" vertex="1">
           <mxGeometry height="191" width="489" x="2263.79" y="-179.20000000000005" as="geometry" />
         </mxCell>
-        <mxCell id="syDbsgWmFwa3vqOEjpG_-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeWidth=1.4;strokeColor=#B8C7D9;fillColor=#F6FAFF;fontFamily=Tahoma;shadow=0;" value="" vertex="1">
+        <mxCell id="syDbsgWmFwa3vqOEjpG_-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;arcSize=14;strokeWidth=1.4;strokeColor=#FFFFFF;fillColor=#FFFFFF;fontFamily=Tahoma;shadow=0;" value="" vertex="1">
           <mxGeometry height="259" width="500" x="1627.94" y="570.1000000000001" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-120" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;fontFamily=Tahoma;" value="" vertex="1">
