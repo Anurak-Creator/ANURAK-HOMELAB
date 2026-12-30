@@ -1,9 +1,12 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (compatible; diagrams.net)">
   <diagram name="BOI Network Diagram - Layout V4 Fixed" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="1747" dy="770" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="2101" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="5Rhl7s0qv3EYgRlhYsuw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="336" width="528.79" x="81.21" y="1264" as="geometry" />
+        </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-226" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeWidth=1.4;strokeColor=#B8C7D9;fillColor=#F6FAFF;fontFamily=Sarabun;shadow=0;" value="" vertex="1">
           <mxGeometry height="191" width="489" x="1991" y="86.99999999999996" as="geometry" />
         </mxCell>
@@ -817,6 +820,12 @@
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-206" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l3_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="EX4000 48P x1" vertex="1">
           <mxGeometry height="50" width="50" x="2047.05" y="677.5" as="geometry" />
+        </mxCell>
+        <mxCell id="5Rhl7s0qv3EYgRlhYsuw-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="336" width="473" x="610" y="1264" as="geometry" />
+        </mxCell>
+        <mxCell id="5Rhl7s0qv3EYgRlhYsuw-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="336" width="473" x="1083" y="1264.02" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
