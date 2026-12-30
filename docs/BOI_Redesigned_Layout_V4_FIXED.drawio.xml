@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (compatible; diagrams.net)">
   <diagram name="BOI Network Diagram - Layout V4 Fixed" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="1186" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="858" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -31,11 +31,8 @@
         <mxCell id="ckvNwZAiyqLI4WobMt4t-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="117" width="99" x="468" y="1322" as="geometry" />
         </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-5" edge="1" parent="1" source="syDbsgWmFwa3vqOEjpG_-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeWidth=2;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.503;entryY=0;entryDx=0;entryDy=0;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" target="ckvNwZAiyqLI4WobMt4t-9">
-          <mxGeometry relative="1" x="0.5419" as="geometry" />
-        </mxCell>
         <mxCell id="syDbsgWmFwa3vqOEjpG_-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;roundedPerimeter=1;verticalAlign=top;" value="Core Switch" vertex="1">
-          <mxGeometry height="85.01" width="253" x="879" y="952.17" as="geometry" />
+          <mxGeometry height="85.01" width="253" x="878" y="951.17" as="geometry" />
         </mxCell>
         <mxCell id="syDbsgWmFwa3vqOEjpG_-36" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeWidth=2;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="">
           <mxGeometry relative="1" as="geometry">
@@ -102,61 +99,61 @@
           <mxGeometry height="134" width="489" x="1997.4" y="384.29999999999995" as="geometry" />
         </mxCell>
         <mxCell id="4uY5BolanuNEltlX_62s-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;roundedPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="65.83" width="136.29" x="554.7" y="1152" as="geometry" />
+          <mxGeometry height="65.83" width="136.29" x="663.86" y="1060.06" as="geometry" />
         </mxCell>
         <mxCell id="syDbsgWmFwa3vqOEjpG_-66" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.virtual_machine;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="Clearpass" vertex="1">
-          <mxGeometry height="22.06" width="35.81" x="572.55" y="1163.09" as="geometry" />
+          <mxGeometry height="22.06" width="35.81" x="681.7099999999999" y="1071.1499999999999" as="geometry" />
         </mxCell>
         <mxCell id="syDbsgWmFwa3vqOEjpG_-67" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.virtual_machine;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="Clearpass" vertex="1">
-          <mxGeometry height="22.06" width="35.81" x="633.29" y="1163.09" as="geometry" />
+          <mxGeometry height="22.06" width="35.81" x="742.4499999999999" y="1071.1499999999999" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeWidth=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" target="4uY5BolanuNEltlX_62s-19">
           <mxGeometry relative="1" x="0.1742" as="geometry">
-            <mxPoint x="623.015" y="1129" as="sourcePoint" />
+            <mxPoint x="732.175" y="1037.06" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-37" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-39" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.002;exitY=0.87;exitDx=0;exitDy=0;exitPerimeter=0;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" target="ckvNwZAiyqLI4WobMt4t-36">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;roundedPerimeter=1;verticalAlign=top;" value="Server Farm Switch" vertex="1">
-          <mxGeometry height="97" width="136.29" x="938.3600000000001" y="1064.3" as="geometry" />
-        </mxCell>
-        <mxCell id="syDbsgWmFwa3vqOEjpG_-71" edge="1" parent="1" source="syDbsgWmFwa3vqOEjpG_-50" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;strokeWidth=2;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" target="syDbsgWmFwa3vqOEjpG_-70">
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-31" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.014;entryY=0.542;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=none;startFill=0;endArrow=none;endFill=0;strokeColor=#FF3333;shape=link;" target="RmoxABEPMrDCI9_yatD9-9" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-33" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;entryX=-0.031;entryY=0.548;entryDx=0;entryDy=0;entryPerimeter=0;" target="ckvNwZAiyqLI4WobMt4t-13">
+          <mxGeometry relative="1" x="0.1093" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="826.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-34" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;entryX=-0.026;entryY=0.548;entryDx=0;entryDy=0;entryPerimeter=0;" target="ckvNwZAiyqLI4WobMt4t-15">
+          <mxGeometry relative="1" x="-0.4493" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="885.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ckvNwZAiyqLI4WobMt4t-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;strokeColor=#000000;roundedPerimeter=1;verticalAlign=top;" value="Server Farm Switch" vertex="1">
+          <mxGeometry height="97" width="160" x="652" y="940.18" as="geometry" />
+        </mxCell>
+        <mxCell id="syDbsgWmFwa3vqOEjpG_-71" edge="1" parent="1" source="UrBVsEn5GzI1T7t5l9qg-29" style="curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;strokeWidth=2;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;entryX=0.025;entryY=0.579;entryDx=0;entryDy=0;entryPerimeter=0;" target="UrBVsEn5GzI1T7t5l9qg-30">
+          <mxGeometry relative="1" x="-0.0157" as="geometry">
+            <mxPoint x="723.56" y="992.7" as="sourcePoint" />
+            <mxPoint x="742.56" y="992.6799999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="RDiB2TXgjz5CkDnUbM9f-35" connectable="0" parent="syDbsgWmFwa3vqOEjpG_-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="DAC" vertex="1">
-          <mxGeometry relative="1" x="-0.1228" y="-1" as="geometry">
+          <mxGeometry relative="1" x="-0.4258" y="-1" as="geometry">
             <mxPoint x="1" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="syDbsgWmFwa3vqOEjpG_-50" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
-          <mxGeometry height="50" width="50" x="948.0000000000001" y="1091.8" as="geometry" />
+        <mxCell id="ckvNwZAiyqLI4WobMt4t-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;IPAM&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="52.71" x="794.2099999999999" y="813.55" as="geometry" />
         </mxCell>
-        <mxCell id="syDbsgWmFwa3vqOEjpG_-70" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l2_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
-          <mxGeometry height="50" width="50" x="1016.9999999999999" y="1091.8" as="geometry" />
-        </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;IPAM&lt;/span&gt;" vertex="1">
-          <mxGeometry height="24" width="52.71" x="548.4999999999999" y="1011.05" as="geometry" />
-        </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;IPAM&lt;/span&gt;" vertex="1">
-          <mxGeometry height="24" width="52.71" x="548.4999999999999" y="1059.05" as="geometry" />
-        </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-17" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.012;exitY=0.5;exitDx=0;exitDy=0;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;">
-          <mxGeometry relative="1" x="0.02" as="geometry">
-            <mxPoint x="548.5" y="1092.0500000000002" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="ckvNwZAiyqLI4WobMt4t-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;IPAM&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="52.71" x="794.2099999999998" y="872.3" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#330000;fontSize=22;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;font&gt;Aruba&amp;nbsp; 9106&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="22" width="60" x="664.64" y="738.3" as="geometry" />
-        </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;rounded=0;fontColor=#330000;fontSize=22;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;CX6300M x2&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="17" width="81.67" x="966.5200000000001" y="1144.3" as="geometry" />
-        </mxCell>
-        <mxCell id="ckvNwZAiyqLI4WobMt4t-28" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;">
-          <mxGeometry relative="1" x="0.4271" as="geometry">
-            <mxPoint x="941.9999999999999" y="1089.3" as="sourcePoint" />
-            <mxPoint x="548.5" y="1044.0500000000002" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry height="22" width="60" x="638" y="852.05" as="geometry" />
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=center;verticalAlign=bottom;rounded=0;fontColor=#ffffff;fontSize=33;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;labelBackgroundColor=none;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;&amp;nbsp;สำนักงานใหญ่ ชั้น 2 DATA CENTER&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="37" width="344.65" x="716.0000000000001" y="692.8" as="geometry" />
@@ -605,14 +602,14 @@
         <mxCell id="ckvNwZAiyqLI4WobMt4t-271" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l3_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="EX4000 48P x1" vertex="1">
           <mxGeometry height="39.15" width="39.15" x="2045" y="122.99999999999994" as="geometry" />
         </mxCell>
-        <mxCell id="RmoxABEPMrDCI9_yatD9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;WLC&lt;/span&gt;" vertex="1">
-          <mxGeometry height="24" width="52.71" x="668.2900000000001" y="763.3" as="geometry" />
+        <mxCell id="RmoxABEPMrDCI9_yatD9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;WLC&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="52.71" x="641.6500000000001" y="877.05" as="geometry" />
         </mxCell>
-        <mxCell id="RmoxABEPMrDCI9_yatD9-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;WLC&lt;/span&gt;" vertex="1">
-          <mxGeometry height="24" width="52.71" x="747.5000000000001" y="764.3" as="geometry" />
+        <mxCell id="RmoxABEPMrDCI9_yatD9-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;WLC&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="52.71" x="638.6500000000001" y="813.55" as="geometry" />
         </mxCell>
         <mxCell id="RmoxABEPMrDCI9_yatD9-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#330000;fontSize=22;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;font&gt;Aruba&amp;nbsp; 9106&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="22" width="60" x="743.2100000000002" y="737.3" as="geometry" />
+          <mxGeometry height="22" width="60" x="634.3600000000001" y="786.55" as="geometry" />
         </mxCell>
         <mxCell id="RDiB2TXgjz5CkDnUbM9f-28" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l3_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
           <mxGeometry height="50" width="50" x="2491.9" y="1325.5" as="geometry" />
@@ -623,11 +620,11 @@
         <mxCell id="ckvNwZAiyqLI4WobMt4t-102" parent="1" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l3_switch;fillColor=#FAFAFA;strokeColor=#005073;labelPerimeter=1;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="EX4000 48P x3" vertex="1">
           <mxGeometry height="50" width="50" x="2492.05" y="1361" as="geometry" />
         </mxCell>
-        <mxCell id="RDiB2TXgjz5CkDnUbM9f-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;rotation=90;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
-          <mxGeometry height="30" width="10.5" x="691.7500000000001" y="782.55" as="geometry" />
+        <mxCell id="RDiB2TXgjz5CkDnUbM9f-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;rotation=180;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
+          <mxGeometry height="30" width="10.5" x="701.2100000000002" y="871.05" as="geometry" />
         </mxCell>
-        <mxCell id="RDiB2TXgjz5CkDnUbM9f-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;rotation=90;fillColor=none;gradientColor=none;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;" value="" vertex="1">
-          <mxGeometry height="30" width="10.5" x="771.7500000000001" y="782.55" as="geometry" />
+        <mxCell id="RDiB2TXgjz5CkDnUbM9f-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;rotation=90;fillColor=none;gradientColor=none;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;direction=south;" value="" vertex="1">
+          <mxGeometry height="10.5" width="30" x="691.46" y="820.3" as="geometry" />
         </mxCell>
         <mxCell id="RDiB2TXgjz5CkDnUbM9f-37" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;rounded=0;fontSize=33;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;labelBackgroundColor=none;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;สำนักงานใหญ่ ชั้น 2&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="41" width="181" x="642" y="1295.5" as="geometry" />
@@ -830,6 +827,25 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="948" y="982.0499999999997" as="sourcePoint" />
             <mxPoint x="1055.7899999999997" y="982.0499999999997" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-27" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeWidth=2;fontFamily=Sarabun;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSarabun;entryX=-0.005;entryY=0.431;entryDx=0;entryDy=0;" target="syDbsgWmFwa3vqOEjpG_-42" value="">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint x="800.8199999999999" y="989.28" as="sourcePoint" />
+            <mxPoint x="887.6099999999997" y="988.3299999999997" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-29" parent="1" style="image;aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/switch/Switch_24_port_L3.svg;points=[[0.352,0,0],[0.5,0.876,0],[0.077,0.5,0],[0.93,0.5,0],[0.992,0.555,0],[0.99,0.733,0],[0.005,0.441,0],[0.005,0.263,0]];labelPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 0, 0); font-family: Sarabun; font-size: 11px; background-color: rgb(241, 243, 244);&quot;&gt;CX6300M&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41.13" width="60" x="657.52" y="968.1099999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-30" parent="1" style="image;aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/switch/Switch_24_port_L3.svg;points=[[0.352,0,0],[0.5,0.876,0],[0.077,0.5,0],[0.93,0.5,0],[0.992,0.555,0],[0.99,0.733,0],[0.005,0.441,0],[0.005,0.263,0]];labelPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 0, 0); font-family: Sarabun; font-size: 11px; background-color: rgb(241, 243, 244);&quot;&gt;CX6300M&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41.13" width="60" x="740.15" y="964.8699999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-32" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.021;entryY=0.419;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;shape=link;strokeColor=#FF3333;" target="RmoxABEPMrDCI9_yatD9-3">
+          <mxGeometry relative="1" x="-0.1496" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="887.1" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
