@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (compatible; diagrams.net)">
   <diagram name="BOI Network Diagram - Layout V4 Fixed" id="YhwvubZ3yZ0Cg72qISaf">
-    <mxGraphModel dx="5363" dy="5804" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="3730" dy="4588" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1810" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -181,15 +181,6 @@
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-110" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;rounded=0;fontSize=33;fontFamily=Tahoma;labelBackgroundColor=none;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;font-size: 22px; text-wrap-mode: nowrap;&quot;&gt;ศูนย์บริการนักลงทุนและบุคลากรต่างชาติ (TIESC)&lt;/span&gt;" vertex="1">
           <mxGeometry height="33.15" width="450" x="1648.79" y="736.6000000000001" as="geometry" />
-        </mxCell>
-        <mxCell id="UrBVsEn5GzI1T7t5l9qg-161" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.512;exitY=0.009;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#009900;">
-          <mxGeometry relative="1" x="0.0003" as="geometry">
-            <Array as="points">
-              <mxPoint x="2050" y="558.4" />
-              <mxPoint x="2050" y="320" />
-            </Array>
-            <mxPoint x="1830" y="320" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="ckvNwZAiyqLI4WobMt4t-113" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;arcSize=18;fontSize=13;align=center;fontFamily=Tahoma;strokeColor=#000000;verticalAlign=top;" value="Distrubuition Switch" vertex="1">
           <mxGeometry height="144.5" width="128" x="1987.94" y="557.1000000000001" as="geometry" />
@@ -995,6 +986,15 @@
         </mxCell>
         <mxCell id="UrBVsEn5GzI1T7t5l9qg-152" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=2;rotation=90;fillColor=none;gradientColor=none;fontFamily=Tahoma;direction=west;" value="" vertex="1">
           <mxGeometry height="30" width="10.5" x="2776.04" y="966.2499999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="UrBVsEn5GzI1T7t5l9qg-161" edge="1" parent="1" source="ckvNwZAiyqLI4WobMt4t-113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.512;exitY=0.009;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#009900;">
+          <mxGeometry relative="1" x="0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="2050" y="558.4" />
+              <mxPoint x="2050" y="320" />
+            </Array>
+            <mxPoint x="1830" y="320" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="UrBVsEn5GzI1T7t5l9qg-153" parent="1" style="image;aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/switch/Switch_24_port_L3.svg;points=[[0.352,0,0],[0.5,0.876,0],[0.077,0.5,0],[0.93,0.5,0],[0.992,0.555,0],[0.99,0.733,0],[0.005,0.441,0],[0.005,0.263,0]];labelPerimeter=1;fontFamily=Tahoma;" value="&lt;span style=&quot;background-color: rgb(241, 243, 244);&quot;&gt;EX4650-48Y&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: light-dark(rgb(241, 243, 244), rgb(27, 29, 30)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;AFO x2&lt;/span&gt;" vertex="1">
           <mxGeometry height="51" width="74.4" x="2014.74" y="616.98" as="geometry" />
